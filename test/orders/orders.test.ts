@@ -144,7 +144,7 @@ describe("Orders & Concurrency API", () => {
     });
 
     expect(res2.statusCode).toBe(200);
-    expect(res1.json().id).toBe(orderId1);
+    expect(res2.json().id).toBe(orderId1);
   })
 
   // TEST 3: Rollback

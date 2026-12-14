@@ -133,7 +133,7 @@ export const ordersRoutes: FastifyPluginAsyncZod = async (app) => {
         const currency = reservedTickets[0]?.currency ?? "TRY";
         const expiresAt = new Date(Date.now() + 10 * 60 * 1000);
 
-        const [order] = await db
+        const [order] = await tx
           .insert(orders)
           .values({
             userId,

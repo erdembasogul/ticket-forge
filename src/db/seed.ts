@@ -9,7 +9,7 @@ async function seed() {
   const [admin] = await db
     .insert(users)
     .values({
-      email: "admin@ticketforget.local",
+      email: "admin@ticketforge.local",
       passwordHash,
       fullName: "Admin User",
       role: "admin"
@@ -20,7 +20,7 @@ async function seed() {
   const [user] = await db
     .insert(users)
     .values({
-      email: "user@ticketforget.local",
+      email: "user@ticketforge.local",
       passwordHash,
       fullName: "User User",
       role: "user"
